@@ -1,0 +1,10 @@
+names:
+- armpits
+- cloth_line
+- fish_egg
+- base1_end
+- base_mid
+- bottom_line
+path: C:/Users/NetworkStalker/Documents/amulet_yolov11_by_amulet
+train: C:/Users/NetworkStalker/Documents/amulet_yolov11_by_amulet/images/train
+val: C:/Users/NetworkStalker/Documents/amulet_yolov11_by_amulet/images/val
